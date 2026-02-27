@@ -92,3 +92,10 @@ testAsset.ReadAll();
 
 ### Special thanks to
 This project was heavily based on [CUE4Parse](https://github.com/FabianFG/CUE4Parse) with the goal of recreating Unreal Engine's asset reading and writing functionality as an easy to use API
+
+## Mobile UAssetGUI design prototype
+This repository now includes a modular Android XML prototype for a premium mobile **UAssetGUI** experience under `mobile/android`.
+
+See:
+- `docs/UAssetGUI.Mobile.Architecture.md`
+- `mobile/android/README.md`
