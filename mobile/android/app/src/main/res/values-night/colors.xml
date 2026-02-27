@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brandPurple">#B39DFF</color>
+    <color name="brandBlue">#4FC3FF</color>
+    <color name="brandRed">#FF6B60</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="surfaceBackground">#0F1115</color>
+    <color name="textPrimary">#F6F7FB</color>
+    <color name="textMuted">#A9B0C0</color>
+</resources>

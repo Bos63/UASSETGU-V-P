@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/surfaceBackground">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="UAssetGUI"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/brandBlue" />
+
+    <EditText
+        android:id="@+id/inputKey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:hint="Panel key"
+        android:textColor="@color/textPrimary"
+        android:textColorHint="@color/textMuted"
+        android:backgroundTint="@color/brandPurple" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Giriş Yap"
+        android:backgroundTint="@color/brandRed"
+        android:textColor="@color/white" />
+
+</LinearLayout>
